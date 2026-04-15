@@ -1,0 +1,146 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #f4f6f9;
+    color: #333;
+    padding: 20px;
+}
+
+main {
+    max-width: 900px;
+    margin: auto;
+}
+
+section {
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+h1 {
+    margin-bottom: 15px;
+    color: #2c3e50;
+}
+
+h2 {
+    margin-bottom: 10px;
+}
+
+h3 {
+    margin: 10px 0;
+}
+
+button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    background: #3498db;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 10px;
+}
+
+button:hover {
+    background: #2980b9;
+}
+
+input {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    margin: 5px 5px 10px 0;
+    width: calc(100% - 10px);
+    max-width: 300px;
+}
+
+#posts h3 {
+    background: #ecf0f1;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.usuario {
+    list-style: none;
+    margin-top: 10px;
+    padding: 10px;
+    background: #ecf0f1;
+    border-radius: 8px;
+}
+
+.usuario .nome {
+    font-weight: bold;
+    color: #2c3e50;
+}
+
+.usuario .detalhes {
+    margin-top: 8px;
+}
+
+#cartoes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.cartao {
+    background: #3498db;
+    color: white;
+    padding: 15px;
+    border-radius: 10px;
+    width: calc(50% - 10px);
+    min-width: 200px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+}
+
+#cep-detalhes {
+    margin-top: 10px;
+    background: #ecf0f1;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+#formulario {
+    margin-top: 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+#listaUsuarios li {
+    background: #ecf0f1;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 8px;
+}
+
+#listaUsuarios .nome {
+    color: #2c3e50;
+    font-weight: bold;
+}
+
+#listaUsuarios .detalhes {
+    margin-top: 8px;
+}
+
+#estatos {
+    margin: 10px 0;
+    font-weight: bold;
+    color: #e67e22;
+}
+
+@media (max-width: 600px) {
+    .cartao {
+        width: 100%;
+    }
+
+    input {
+        max-width: 100%;
+    }
+}
