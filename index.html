@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Lição de API</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <main>
@@ -15,27 +16,39 @@
             </div>
             <button id="btn-usuarios">Carregar usuários</button>
         </section>
-        <br><hr><br>
+        <br><hr>
         <section>
             <h1>Nível 2</h1>
-            <input type="number" placeholder="digite um id">
+            <input type="number" placeholder="digite um id" id="idInput">
             <button id="idBtn">Carregar Usuário</button>
+            <div id="usuario-detalhes"></div>
         </section>
-        <br><hr><br>
+        <br><hr>
         <section>
             <h1>Nível 3</h1>
+            <input type="number" placeholder="digite um id de 1 a 10" id="cartaoInput">
+            <button id="cartaoBtn">Mostrar Usuário</button>
+            <div id="cartoes"></div>
         </section>
-        <br><hr><br>
+        <br><hr>
         <section>
             <h1>Nível 4</h1>
+            <input type="cep" name="cep" placeholder="digite um CEP" id="cepInput">
+            <button id="cepBtn">Pesquisar CEP</button>
+            <div id="cep-detalhes"></div>
+            <div id="formulario">
+                <input type="name" name="nome" placeholder="Nome Completo" id="nomeInput">
+                <input type="email" name="email" placeholder="Email" id="emailInput">
+                <button id="enviarBtn">Enviar</button>
+            </div>
         </section>
-        <br><hr><br>
-        <section>
-            <h1>Nível 5</h1>
-        </section>
-        <br><hr><br>
+        <br><hr>
         <section>
             <h1><strong>DESAFIO FINAL</strong></h1>
+            <button id="carregarBtn">Carregar Usuários</button>
+            <input type="text" id="busca" placeholder="Buscar usuário pelo nome...">
+            <p id="estatos"></p>
+            <ul id="listaUsuarios"></ul>
         </section>
     </main>
     <script src="main.js"></script>
